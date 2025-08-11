@@ -1,0 +1,42 @@
+
+#changecolor{
+
+    color: dimgray;
+    
+  
+     
+
+}
+
+#changecolor:hover{
+
+    color: red;
+}
+
+.point:hover{
+
+    cursor: pointer;
+     outline-color:gold ;
+     color:orangered;
+}
+ a{
+  color:black;
+  text-decoration: none;
+   justify-content: center;
+
+ }
+
+a:hover{
+   color: orangered;
+   
+    
+}
+
+#gg{
+    color: aliceblue;
+}
+
+#gg:hover{
+    color: gold;
+}
+
